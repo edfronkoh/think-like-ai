@@ -1,0 +1,2 @@
+# Think Like an AI
+Standalone mangoSTEEMS learning activity. Open index.html locally or upload index.html and logo.png to a GitHub repository and deploy to Vercel using the Other framework preset. No build command, accounts, API keys or external dependencies. Three stages: 12 prediction challenges, 4 context comparisons, and a temperature sampling experiment. Probabilities are illustrative and not outputs from a real language model. Progress is session-only; no LMS integration.
